@@ -144,3 +144,13 @@ symbol/side/SL/entry 100% 正确，但 TP 提取系统性缺陷 9 处——全�
 | 听指令版 | -80.49R | **-1.98R（接近打平）** |
 | 实盘收益卡 | **0 张**（"450 PIPS DONE"流水线） | **19 张 Bitunix 真实卡** |
 | 结论 | 拉黑 | 观察名单（要跟只能跟听指令版） |
+
+
+## 六、引擎配套模块清单（本轮沉淀，均已在 repo）
+
+| 模块 | 作用 |
+|---|---|
+| fetch/discord_history.py | 用户 token 抓取（已有）；bot 模式变体在内部工作区（token 读取不入库） |
+| fetch/klines_fallback.py | K 线三级降级数据源 |
+| signal_parser/profit_announcement_audit.py | 由果溯因漏单审计（补 missed_detector 的正向扫描） |
+| tools/verification.py | 20% 抽检样本生成 + 三档统计 |
