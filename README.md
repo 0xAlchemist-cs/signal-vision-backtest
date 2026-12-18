@@ -208,3 +208,9 @@ python -m pytest tests/ -q
 ### 许可证
 
 MIT
+
+
+## 实战复盘与案例（2026-12）
+
+- [docs/engine-precision-lessons-2026-12.md](docs/engine-precision-lessons-2026-12.md) —— 信号解析与回测引擎精度问题总结：15 类解析格式变体坑、口径层前视/幸存者偏差、数据源深度与替代（Dukascopy bi5/Yahoo 1h 降级）、20% 随机抽检 + 由果溯因漏单清零核验方法论，附 Minga 频道 v1→v5 全程收敛轨迹（-8.2R → -1.98R）。
+- [examples/parse_minga_v5.py](examples/parse_minga_v5.py) / [examples/parse_sniper_v2.py](examples/parse_sniper_v2.py) —— 两轮核验迭代后的实战解析器（多信号分段、多档 TP 全量提取、k 后缀、管理宽匹配、序号污染过滤）。
